@@ -8818,5 +8818,86 @@
     "jurisdiction": "ONSHORE",
     "regulator": "VARA",
     "first_seen": "2026-12-18T05:21:52+00:00"
+  },
+  {
+    "title": "Insurance Agents Regulation",
+    "url": "https://rulebook.centralbank.ae/en/rulebook/insurance-agents-regulation",
+    "hash": "d5e169e6ab6001e5",
+    "source": "CBUAE Rulebook Updates",
+    "jurisdiction": "ONSHORE",
+    "regulator": "CBUAE",
+    "first_seen": "2026-12-18T12:44:20+00:00"
+  },
+  {
+    "title": "Crypto Exchange WhiteBIT Acquires VARA Licence to Offer Exchange Services in Dubai - GlobeNewswire",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOd09tNG5ILTNjMlpOSVVCclFfSDNzcWk0b2h1b0FobXp1NjZVejJ3ZjF1a2RNMkE5Rm44dlNhd21WSmx6UmpudjAyc0lfWlVMcFhZeTdoQS1veWIxRktXRVJ0S2FTVGF5cXVYNkxvOEFmWjNUVUlaR2x3Q05MSDM4ajhiUkZMd21fa1RhSGVYYVhYUVhKYi1ZLU53SGo3cEJRVE9iSlZJcFhGY0lpbTBtV1M0cWRkNEU4Zy1USWtmMG9FYno2bG9hUzlQbEd5aVBWeDd2dzdqSlJfSDBTLTlsWTFLV2FLYm5ubGc?oc=5",
+    "hash": "b46a92d7fa1527c5",
+    "source": "VARA press backstop (Google News)",
+    "jurisdiction": "ONSHORE",
+    "regulator": "VARA",
+    "first_seen": "2026-12-18T12:44:20+00:00"
+  },
+  {
+    "title": "Bitget Secures Full Licence from Dubai's VARA to Build an Innovation Hub for MENA - BeInCrypto",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rM3hWdnlvZklXZDRwTGR3b2d4ZS15QUpoSWtYRWZjWno5TFliOS1xV1JKOS1hNzJ5U3ZaTjBaNnd1b0lLRWFwdGxjejZ1dUczZ0x6emYtcFZqMXY5QzNuQWZKd2R0ODhpRzNRZDNLTQ?oc=5",
+    "hash": "945b6cf8d430f56d",
+    "source": "VARA press backstop (Google News)",
+    "jurisdiction": "ONSHORE",
+    "regulator": "VARA",
+    "first_seen": "2026-12-18T12:44:20+00:00"
+  },
+  {
+    "title": "Bitget VARA Licence opens Dubai Trading, with Derivatives Left Out - FinanceX Magazine",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNkU4TzJaTk1ST0R0WTN6WkZQd0NSMTRsOVN4VTNhLUpBWVloeDRVMXNxTHlhSHNhVFZUdVFRYzRELVNaTlBwaDY4NDI0aUxmVVNfeFJFSndvakxOSnZBUG5fQk5JRlhFZWhFbnI3dmUzcXJabE53X2xNT3loRXJCdTc5VElOeml6VUs2TUdGUWwxamtNU0U4dWJONDZBTy1pNS1adDRB?oc=5",
+    "hash": "e211ecb56d209729",
+    "source": "VARA press backstop (Google News)",
+    "jurisdiction": "ONSHORE",
+    "regulator": "VARA",
+    "first_seen": "2026-12-18T12:44:20+00:00"
+  },
+  {
+    "title": "Bitget Said to Win Full Dubai Crypto License, Plans 5x Margin Trading - BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Kc29IWW5sZ3RkV0JpWEllX1pIay10LXdGTlJGY1BFdml0S3Iydm1SNWRtSlpzXy12bVJoRXBUdnp1cldrR21wMndXX21CQXBfblp1ZVVHNW9BamlNekJoVDlBODJ2a0lZZzRRNnB4cEltQjFYMGc?oc=5",
+    "hash": "9a6304ea27e38e3d",
+    "source": "VARA press backstop (Google News)",
+    "jurisdiction": "ONSHORE",
+    "regulator": "VARA",
+    "first_seen": "2026-12-18T12:44:20+00:00"
+  },
+  {
+    "title": "Triple-A secures full VARA licence for broker-dealer services in Dubai - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUEJlWGFCbFhOaGFHTHJZbUJZVnVmeVFZN3c5YVhDUFJwSjFKeGF0U1RwSkhpZEdOTnZ1UUh0b1UydVRBRGI2WGZBTldfSzl1Wll3Y0VaYmQ3cmNIUUxLQlFHOTJNR0tqUmtmMUtVbm9IajFZcUFfdkhmOXd3RUtNWjJBV21hOGE1NW4yLWMtVXYxWWF1d1JFa0dUd0VZZw?oc=5",
+    "hash": "638bd804a3836ed0",
+    "source": "VARA press backstop (Google News)",
+    "jurisdiction": "ONSHORE",
+    "regulator": "VARA",
+    "first_seen": "2026-12-18T12:44:20+00:00"
+  },
+  {
+    "title": "WhiteBIT Wins Dubai Crypto License, Eyes UAE Market Entry in 2027 - Cryptonews.net",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KYlc1WExnb0FTa3RlSnNzZ0tEX2xZM3pwRkREQldCVUNVZXlXYUszc2t4ZHZXY05FNFNFTlNnbk02eW13UnJPdWRpc01ZRjVPa3UxREtuVQ?oc=5",
+    "hash": "e8acf4e42657128d",
+    "source": "VARA press backstop (Google News)",
+    "jurisdiction": "ONSHORE",
+    "regulator": "VARA",
+    "first_seen": "2026-12-18T12:44:20+00:00"
+  },
+  {
+    "title": "Bitget secures Dubai crypto license to establish MENA hub - Crypto News",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56Vlg5N08wQjVJVzkwaXRKcDlFZXdUeHhaWXY2WFBVbGEtcDViaXR3Z1pxVlJuVkJ2QVUwdC1UU1Z1SXMwcllwTmRMaVpUanZWYVNfVU8zZUVxYWhULUk0eGNackZ5Ny12M2RuMHpZcWZPbnZI?oc=5",
+    "hash": "09a0b54f28cecf2a",
+    "source": "VARA press backstop (Google News)",
+    "jurisdiction": "ONSHORE",
+    "regulator": "VARA",
+    "first_seen": "2026-12-18T12:44:20+00:00"
+  },
+  {
+    "title": "Bitget reportedly secured a Dubai VASP license, but VARA’s public register still shows only in-principle approval. - Pluang",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTl3c3lrOXRJX3p3bGdUU2FYRXQ3NjhVdlVJSkFaUUxYM1E2ang0b2xhVi04Z0NwVEFkTkhNSHk1UVYyWDlWQ3pwcEhzWG82Mlh5TE1GZmotbmhJU2Zva090S1AtblpNMWVsWjMyT2tyLWk3QjN5VHJjbkUwTEI3ekJsRWZqZGtZbFZoQg?oc=5",
+    "hash": "1a0f3fea1057d858",
+    "source": "VARA press backstop (Google News)",
+    "jurisdiction": "ONSHORE",
+    "regulator": "VARA",
+    "first_seen": "2026-12-18T12:44:20+00:00"
   }
 ]
