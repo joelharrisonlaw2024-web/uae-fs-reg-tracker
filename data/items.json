@@ -9529,5 +9529,23 @@
     "jurisdiction": "ONSHORE",
     "regulator": "CBUAE",
     "first_seen": "2026-12-31T01:02:31+00:00"
+  },
+  {
+    "title": "Abu Dhabi Global Market Courts Procedural Developments - Legal 500",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU0o0b1BfMmFPX1NlNlNUNmxReHNkdWVMLXhmX3FHaXVza3l4dWNIMXgzUHJ6TFd1cUY0d2dhTWEzQy1WdVBkcU44ZHNUWUhleVNCRVBxX1VNVEdUYjY4cm5xNHRHV2hSUDhvQnk1ZGFXN1VndEZvZnk5X042Znpmc1JsWGJoMGZuTGowck9feTcxRE9SZTVEY2F3bWZtenNSVVdsQ0hoemo3T3Ytai1vTXVUdEt4ZjlJc1ZsV0tVNHlUYTZkaW1NUmpmLWZpdHY4OElQR1ZONGFfemNXUjlV?oc=5",
+    "hash": "90dadb9d257d1c86",
+    "source": "ADGM / FSRA press backstop (Google News)",
+    "jurisdiction": "ADGM",
+    "regulator": "FSRA / ADGM",
+    "first_seen": "2026-12-31T17:53:56+00:00"
+  },
+  {
+    "title": "Bitget Secures Full VARA Licence to Expand Regulated Operations in Dubai - TechAfrica News",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSjhja2JCaWZjWUNCUWpTeGtyaEszcF95RFZFYjM0dU13S3J2UEFZbkllSkE5OW8ydzU3c2ZXMWpxaUd1RWFZNC0zY3daaFgtakRmWkQzRHpodGNzbmF6MzFBUGx5cUN4d3lnSG5zdkIwZk4zQnlVLUdaTmNnaUc3ZmFWNDFkNWZ2V3N0a1daZk5EQTI5dlRtNWY3TQ?oc=5",
+    "hash": "a232591bd1293093",
+    "source": "VARA press backstop (Google News)",
+    "jurisdiction": "ONSHORE",
+    "regulator": "VARA",
+    "first_seen": "2026-12-31T17:53:56+00:00"
   }
 ]
